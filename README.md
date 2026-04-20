@@ -1,1 +1,1 @@
-# Transfer-Learning-for-Chest-X-Ray-Pneumonia-Image
+# Transfer Learning for Chest XRay Pneumonia Image
